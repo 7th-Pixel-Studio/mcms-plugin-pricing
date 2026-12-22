@@ -1,0 +1,153 @@
+/* Pricing table for MCMS. Cards, prices and the switch follow the theme.
+   Group selectors name the hook twice so they outrank the theme's component
+   classes (.grid, .stack), whose styles load after plugins' styles. */
+
+/* Lines for the other billing period stay hidden in every theme (MCMS 0.3.1
+   does this for all elements; this keeps 0.3.0 right). */
+[data-mcms-plugin="pricing:only"][hidden] {
+  display: none !important;
+}
+
+[data-mcms-plugin="pricing"][data-mcms-plugin] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: var(--space-lg, 1.5rem);
+  align-items: stretch;
+}
+
+[data-mcms-plugin="pricing:plan"][data-mcms-plugin] {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm, 0.75rem);
+  margin: 0;
+  padding: var(--space-lg, 1.5rem);
+  border: var(--border-width, 1px) solid var(--color-border, rgb(0 0 0 / 15%));
+  border-radius: var(--radius-lg, 0.75rem);
+  background: var(--color-surface, transparent);
+}
+
+/* The last element (the button) sits at the bottom of every card. */
+[data-mcms-plugin="pricing:plan"][data-mcms-plugin] > :last-child {
+  margin-top: auto;
+}
+
+/* Featured: works without JavaScript too (read from the options). */
+[data-mcms-plugin="pricing:plan"]:is(
+  [data-mcms-pricing-featured="true"],
+  [data-mcms-plugin-options*="featured=yes"]
+) {
+  border: 2px solid var(--plugin-pricing-accent, var(--color-accent, currentColor));
+  box-shadow: var(--shadow-md, 0 6px 20px rgb(0 0 0 / 10%));
+}
+
+.mcms-pricing__badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  padding: 0.2em 0.8em;
+  border-radius: var(--radius-full, 999px);
+  background: var(--plugin-pricing-accent, var(--color-accent, #2563eb));
+  color: var(--color-on-accent, #fff);
+  font-size: var(--font-size-sm, 0.8125rem);
+  font-weight: var(--font-weight-bold, 600);
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+}
+
+[data-mcms-plugin="pricing:price"][data-mcms-plugin] {
+  margin: 0;
+  font-family: var(--font-family-heading, inherit);
+  font-size: var(--font-size-2xl, 2rem);
+  font-weight: var(--font-weight-bold, 700);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+/* Feature lists: a tick before each item. */
+[data-mcms-plugin="pricing:plan"] :is(ul, ol) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+[data-mcms-plugin="pricing:plan"] :is(ul, ol) > li {
+  position: relative;
+  padding-left: 1.6em;
+}
+
+[data-mcms-plugin="pricing:plan"] :is(ul, ol) > li + li {
+  margin-top: 0.4em;
+}
+
+[data-mcms-plugin="pricing:plan"] :is(ul, ol) > li::before {
+  content: "";
+  position: absolute;
+  top: 0.35em;
+  left: 0.2em;
+  width: 0.45em;
+  height: 0.8em;
+  border-right: 2px solid var(--plugin-pricing-accent, var(--color-accent, currentColor));
+  border-bottom: 2px solid var(--plugin-pricing-accent, var(--color-accent, currentColor));
+  transform: rotate(45deg);
+}
+
+/* The billing switch */
+
+.mcms-pricing__switch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm, 0.75rem);
+  margin: 0 0 var(--space-lg, 1.5rem);
+  padding: 0;
+  border: 0;
+}
+
+.mcms-pricing__legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.mcms-pricing__option {
+  position: relative;
+  display: inline-flex;
+  cursor: pointer;
+}
+
+.mcms-pricing__option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mcms-pricing__option span {
+  padding: 0.5em 1.2em;
+  border: var(--border-width, 1px) solid var(--color-border, rgb(0 0 0 / 20%));
+  border-radius: var(--radius-full, 999px);
+  font-weight: var(--font-weight-bold, 600);
+}
+
+.mcms-pricing__option input:checked + span {
+  border-color: var(--plugin-pricing-accent, var(--color-accent, currentColor));
+  background: var(--plugin-pricing-accent, var(--color-accent, #2563eb));
+  color: var(--color-on-accent, #fff);
+}
+
+.mcms-pricing__option input:focus-visible + span {
+  outline: 3px solid var(--color-focus, #2563eb);
+  outline-offset: 2px;
+}
+
+.mcms-pricing__note {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--color-text-muted, inherit);
+  font-size: var(--font-size-sm, 0.875rem);
+  text-align: center;
+}

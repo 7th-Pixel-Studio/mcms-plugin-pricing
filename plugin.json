@@ -1,0 +1,18 @@
+{
+  "identifier": "pricing",
+  "name": "Pricing table",
+  "version": "1.0.0",
+  "author": "7th Pixel Studio",
+  "description": "Plan cards with a featured plan, a badge, feature lists with ticks, and a switch between billing periods (monthly and yearly prices).",
+  "requires_mcms": ">=0.3.0",
+  "templates": ["pricing_table.json"],
+  "js": ["pricing.js"],
+  "css": ["pricing.css"],
+  "editor_js": [],
+  "editor_css": [],
+  "dependencies": [],
+  "settings": {
+    "switch_label": {"type": "text", "label": "Switch name", "help_text": "What screen readers call the billing switch, unless a table sets label=.", "default": "Billing period", "required": true, "max_length": 60},
+    "accent": {"type": "color", "label": "Accent colour", "help_text": "The featured plan's border, the badge, the ticks and the chosen period. Empty: the theme's accent colour."}
+  }
+}

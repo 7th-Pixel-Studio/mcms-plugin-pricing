@@ -1,0 +1,393 @@
+{
+  "identifier": "pricing_table",
+  "name": "Pricing table",
+  "kind": "component",
+  "description": "Three plans with monthly and yearly prices; the middle one is featured.",
+  "tree": {
+    "version": 1,
+    "tree": {
+      "id": "655819a4-1c08-4634-b3f5-de8190b9f3fb",
+      "component_id": "grid",
+      "values": {
+        "plugin": "pricing",
+        "plugin_options": "periods=Monthly,Yearly; note=Yearly: two months free",
+        "id": "655819a4-1c08-4634-b3f5-de8190b9f3fb"
+      },
+      "style": {},
+      "data_context": {},
+      "children": [
+        {
+          "id": "0308b3a1-2e6f-4c1c-b8ea-d071e2944004",
+          "component_id": "stack",
+          "values": {
+            "plugin": "pricing:plan",
+            "plugin_options": null,
+            "id": "0308b3a1-2e6f-4c1c-b8ea-d071e2944004"
+          },
+          "style": {},
+          "data_context": {},
+          "children": [
+            {
+              "id": "d4be5ca8-e016-405c-851e-dac3c4e67074",
+              "component_id": "heading",
+              "values": {
+                "content": "Starter",
+                "level": 3,
+                "id": "d4be5ca8-e016-405c-851e-dac3c4e67074"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "079a1473-1a78-4601-9aa3-9188f89745db",
+              "component_id": "paragraph",
+              "values": {
+                "content": "For a single site with a few pages.",
+                "id": "079a1473-1a78-4601-9aa3-9188f89745db"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "4e2bca51-2026-4804-85ad-c8d93953b01f",
+              "component_id": "paragraph",
+              "values": {
+                "content": "$9 / month",
+                "plugin": "pricing:price",
+                "plugin_options": "monthly=$9 / month; yearly=$90 / year",
+                "id": "4e2bca51-2026-4804-85ad-c8d93953b01f"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "ca9504f7-55a5-4e7c-b08d-0c2d6723984b",
+              "component_id": "small",
+              "values": {
+                "content": "Billed $90 once a year",
+                "plugin": "pricing:only",
+                "plugin_options": "period=yearly",
+                "id": "ca9504f7-55a5-4e7c-b08d-0c2d6723984b"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "c54d272a-c2a8-4077-8ae8-34eb07e811d4",
+              "component_id": "list",
+              "values": {
+                "type": "unordered",
+                "id": "c54d272a-c2a8-4077-8ae8-34eb07e811d4"
+              },
+              "style": {},
+              "data_context": {},
+              "children": [
+                {
+                  "id": "ec6f5776-8392-483d-b020-66532e82dfc7",
+                  "component_id": "list_item",
+                  "values": {
+                    "content": "1 site",
+                    "id": "ec6f5776-8392-483d-b020-66532e82dfc7"
+                  },
+                  "style": {},
+                  "data_context": {},
+                  "children": []
+                },
+                {
+                  "id": "aa8d422a-d91b-46ce-916a-55e3de73ab49",
+                  "component_id": "list_item",
+                  "values": {
+                    "content": "10 pages",
+                    "id": "aa8d422a-d91b-46ce-916a-55e3de73ab49"
+                  },
+                  "style": {},
+                  "data_context": {},
+                  "children": []
+                },
+                {
+                  "id": "475e058d-65eb-420d-92b5-13ccb245d0be",
+                  "component_id": "list_item",
+                  "values": {
+                    "content": "Email support",
+                    "id": "475e058d-65eb-420d-92b5-13ccb245d0be"
+                  },
+                  "style": {},
+                  "data_context": {},
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "93fc290b-e98c-4959-9e5b-6a4aa1034b16",
+              "component_id": "link",
+              "values": {
+                "content": "Choose Starter",
+                "href": "/contact/",
+                "variant": "button",
+                "id": "93fc290b-e98c-4959-9e5b-6a4aa1034b16"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "16830f5c-5a9b-4bb0-8bf2-ac161b494e0a",
+          "component_id": "stack",
+          "values": {
+            "plugin": "pricing:plan",
+            "plugin_options": "featured=yes; badge=Most popular",
+            "id": "16830f5c-5a9b-4bb0-8bf2-ac161b494e0a"
+          },
+          "style": {},
+          "data_context": {},
+          "children": [
+            {
+              "id": "22aaeacc-d9b3-41de-b817-a49b1fce07fc",
+              "component_id": "heading",
+              "values": {
+                "content": "Business",
+                "level": 3,
+                "id": "22aaeacc-d9b3-41de-b817-a49b1fce07fc"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "d4dff663-520b-4371-be26-0e9c0810d670",
+              "component_id": "paragraph",
+              "values": {
+                "content": "For growing teams with several editors.",
+                "id": "d4dff663-520b-4371-be26-0e9c0810d670"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "a7157339-2b0e-41f3-9d78-0b1a3051ca69",
+              "component_id": "paragraph",
+              "values": {
+                "content": "$29 / month",
+                "plugin": "pricing:price",
+                "plugin_options": "monthly=$29 / month; yearly=$290 / year",
+                "id": "a7157339-2b0e-41f3-9d78-0b1a3051ca69"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "9a24e3fa-fb0c-4faa-9706-ba6b67575b9d",
+              "component_id": "small",
+              "values": {
+                "content": "Billed $290 once a year",
+                "plugin": "pricing:only",
+                "plugin_options": "period=yearly",
+                "id": "9a24e3fa-fb0c-4faa-9706-ba6b67575b9d"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "a5e17751-2e7c-4d05-88e2-5d55bdb026a3",
+              "component_id": "list",
+              "values": {
+                "type": "unordered",
+                "id": "a5e17751-2e7c-4d05-88e2-5d55bdb026a3"
+              },
+              "style": {},
+              "data_context": {},
+              "children": [
+                {
+                  "id": "efbc36be-e048-4dbb-969b-ed97f3125042",
+                  "component_id": "list_item",
+                  "values": {
+                    "content": "5 sites",
+                    "id": "efbc36be-e048-4dbb-969b-ed97f3125042"
+                  },
+                  "style": {},
+                  "data_context": {},
+                  "children": []
+                },
+                {
+                  "id": "bd711d9d-ca71-47c9-960e-c1fa76d0e06c",
+                  "component_id": "list_item",
+                  "values": {
+                    "content": "Unlimited pages",
+                    "id": "bd711d9d-ca71-47c9-960e-c1fa76d0e06c"
+                  },
+                  "style": {},
+                  "data_context": {},
+                  "children": []
+                },
+                {
+                  "id": "1fdd0f74-c4f4-4ce5-83f7-e15d6bfc15f8",
+                  "component_id": "list_item",
+                  "values": {
+                    "content": "Shared sections and menus",
+                    "id": "1fdd0f74-c4f4-4ce5-83f7-e15d6bfc15f8"
+                  },
+                  "style": {},
+                  "data_context": {},
+                  "children": []
+                },
+                {
+                  "id": "f6103340-9159-495a-8b53-a4013eafc430",
+                  "component_id": "list_item",
+                  "values": {
+                    "content": "Priority support",
+                    "id": "f6103340-9159-495a-8b53-a4013eafc430"
+                  },
+                  "style": {},
+                  "data_context": {},
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "85f0ca53-b7f9-4ac4-8523-122d4a4afe6d",
+              "component_id": "link",
+              "values": {
+                "content": "Choose Business",
+                "href": "/contact/",
+                "variant": "button",
+                "id": "85f0ca53-b7f9-4ac4-8523-122d4a4afe6d"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "b5c57ce9-9944-4a6d-98f2-a4ebe5c80a71",
+          "component_id": "stack",
+          "values": {
+            "plugin": "pricing:plan",
+            "plugin_options": null,
+            "id": "b5c57ce9-9944-4a6d-98f2-a4ebe5c80a71"
+          },
+          "style": {},
+          "data_context": {},
+          "children": [
+            {
+              "id": "7b48939e-1256-4a93-a17f-f04d347570ce",
+              "component_id": "heading",
+              "values": {
+                "content": "Enterprise",
+                "level": 3,
+                "id": "7b48939e-1256-4a93-a17f-f04d347570ce"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "74a6ba9c-10c3-4f01-8667-9b6359108a81",
+              "component_id": "paragraph",
+              "values": {
+                "content": "For organisations with many sites.",
+                "id": "74a6ba9c-10c3-4f01-8667-9b6359108a81"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "6e9a6b19-c628-47a1-ac1d-ac801161d51c",
+              "component_id": "paragraph",
+              "values": {
+                "content": "$99 / month",
+                "plugin": "pricing:price",
+                "plugin_options": "monthly=$99 / month; yearly=$990 / year",
+                "id": "6e9a6b19-c628-47a1-ac1d-ac801161d51c"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "5ae9f42a-82ea-41d4-b85d-cc36660a8081",
+              "component_id": "small",
+              "values": {
+                "content": "Billed $990 once a year",
+                "plugin": "pricing:only",
+                "plugin_options": "period=yearly",
+                "id": "5ae9f42a-82ea-41d4-b85d-cc36660a8081"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            },
+            {
+              "id": "83ffbb49-e0ce-4e7c-a2c6-0eacb6ebd01e",
+              "component_id": "list",
+              "values": {
+                "type": "unordered",
+                "id": "83ffbb49-e0ce-4e7c-a2c6-0eacb6ebd01e"
+              },
+              "style": {},
+              "data_context": {},
+              "children": [
+                {
+                  "id": "2b72cb5f-6d1e-42f6-b970-f20faeeba24c",
+                  "component_id": "list_item",
+                  "values": {
+                    "content": "Unlimited sites",
+                    "id": "2b72cb5f-6d1e-42f6-b970-f20faeeba24c"
+                  },
+                  "style": {},
+                  "data_context": {},
+                  "children": []
+                },
+                {
+                  "id": "217f508f-da08-4840-b61d-2ec35f532eb1",
+                  "component_id": "list_item",
+                  "values": {
+                    "content": "Single sign-on",
+                    "id": "217f508f-da08-4840-b61d-2ec35f532eb1"
+                  },
+                  "style": {},
+                  "data_context": {},
+                  "children": []
+                },
+                {
+                  "id": "44bfb3d9-8d35-4559-9fb3-c87cd3938564",
+                  "component_id": "list_item",
+                  "values": {
+                    "content": "A named contact",
+                    "id": "44bfb3d9-8d35-4559-9fb3-c87cd3938564"
+                  },
+                  "style": {},
+                  "data_context": {},
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "5cd3fcf1-25a7-4775-82c6-28a033ab471e",
+              "component_id": "link",
+              "values": {
+                "content": "Choose Enterprise",
+                "href": "/contact/",
+                "variant": "button",
+                "id": "5cd3fcf1-25a7-4775-82c6-28a033ab471e"
+              },
+              "style": {},
+              "data_context": {},
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
